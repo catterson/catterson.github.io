@@ -1,11 +1,14 @@
 ---
 title: ""
 format: 
+  html: default
   revealjs: 
+    output-file: "13_the_end_slide.html"
     slide-level: 3
-    link-external-newwindow: true
-    chalkboard: true
+    smaller: true
+    code-overflow: wrap
     controls: true
+tbl-colwidths: [50,50]
 ---
 
 ## [Check-In : The End is Near!](https://docs.google.com/forms/d/e/1FAIpQLSfU8f7uodD82JI3QIvpMgKwWDafG5zrtjQ2ZMXX4H0_BqwJYw/viewform?usp=header)

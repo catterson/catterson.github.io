@@ -3623,21 +3623,21 @@
     "href": "calstats/slides/13_Conclusion2Intro.html#final-final-project-stuff",
     "title": "",
     "section": "Final Final Project Stuff",
-    "text": "Final Final Project Stuff"
+    "text": "Final Final Project Stuff\n\nProfessor Advice\n\n1. Use the rubric as a guide.\n\nUse paragraphs and headers to guide the reader.\n\nEach new idea is a new paragraph. No solid wall of text please!\nHeaders help orient your reader to the different contents.\n\n“Done is better than perfect”. Prioritize the most important things; set reasonable expectations for yourself and boundaries for the time that you have (e.g., lit review can be superficial; okay if you can’t figure out how to create a scale, just\n\nMake it clear how and where you are doing the work. Label your sections with headers; make sure your tables and graphs are visible.\nThere is no “right” way to do the study. We want to see evidence that you tried and are learning. (But see the rubric.)\n\n\n\n\n\nProfessor Advice\n\n2. Keep it simple.\n\nSimple measures :\n\nokay to use one measure of your DV even thought you had two.\nokay to simplify your categorical variable (e.g., “which of these 15 music types do you love the most” –&gt; “do you like experimental jazz (0 = no; 1 = yes)”)\n\nSimple models : DV ~ IV1 + IV2.\nDone is Better Than Perfect.\n\nDiscussion Section : summary of ways that you could have (or should have) been more complicated in the Discussion Section\nAppendix : List of all your measures. Good practice to be fully transparent about what you measured in the study.\n\n\n\n\n\nProfessor Advice\n\nSTUDENTS WANT TO KEEP THINGS COMPLEX???!\n\nOKAY! All variables included in your models must…\n\nbe supported in your introduction (why are you focusing on this variable, and why might / what past research suggests it be related to the DV?)\nbe described in your measure section.\nbe supported with enough data (each IV adds a dimension to a graph….need a lot of data for complex models.)\n\n\n\n\n\nWriting : Paper Structure\n\nTitle Page\nAbstract\nIntroduction\nMethods (Participants, Measures) –&gt; Results (Tables, Figures, Written)\nDiscussion Section\n\n\n\nWriting : The Abstract (TLDR of your paper)\nComponents of an Abstract :\n\n1-2 sentences : what is your topic and why should we care?\n1-2 sentences : what did you measure / do in your study?\n1-2 sentences : what did you find?\n1-2 sentences : why does this matter?\n\nActivity : Write an Abstract for Each Other\n\nProfessor and Student Example Goes Here :\nYOUR TURN!\n\n\n\nWriting : The Discussion Section\n\nSummary of Results (and Future Studies) :\n\nWhat you found (NO STATS)\nWhy this matters / how this knowledge could be used / what other questions you might ask in the future?\n\nLimitations and Future Directions\n\nWhat would you do differently in your study?\nHow could (or should) future research address these limitations, and why would that be important to do?"
   },
   {
     "objectID": "calstats/slides/13_Conclusion2Intro.html#four-validities-this-semester",
     "href": "calstats/slides/13_Conclusion2Intro.html#four-validities-this-semester",
     "title": "",
     "section": "Four Validities This Semester",
-    "text": "Four Validities This Semester\n\nConstruct Validity\nExternal Validity\nInternal Validity\nStatistical Conclusion Validity"
+    "text": "Four Validities This Semester\n\nConstruct Validity\nExternal Validity\nInternal Validity\nStatistical Conclusion Validity\n\n\n1. Construct Validity\n\nDid we measure what we want to measure?\n(If not, how might this influence the results?)\nDiscuss : how did your measures get at “the truth”? have “error”?\n\n\n\n2. External Validity\n\n\nDo our results generalize to other samples?\n\nsampling error : do we trust the statistical testing?\nsampling bias : who are the people who we studied? what differences might influence the results (and how)?\n\n\n\n\n\n\n\n3. Internal Validity.\n\n\n\nIs the relationship between the variables causal? reverse causal? 3rd variable?\n(Is an experiment possible? What confounds would be most important to control??)"
   },
   {
     "objectID": "calstats/slides/13_Conclusion2Intro.html#statistical-conclusion-validity",
     "href": "calstats/slides/13_Conclusion2Intro.html#statistical-conclusion-validity",
     "title": "",
     "section": "4. Statistical Conclusion Validity",
-    "text": "4. Statistical Conclusion Validity\n\nWas your hypothesis supported by the data?\nWas the relationship between two variables strong?\nWas the relationship between two variables strong?"
+    "text": "4. Statistical Conclusion Validity\n\nWas your hypothesis supported by the data?\nWas the relationship between two variables strong?\nWas the relationship between two variables strong?\n\n\n4. Statistical Conclusion Validity\n\nPrediction (and Error)r = .3r = .3??r = .3??!?\n\n\nBest estimates that the average correlation between two variables is r &lt; .30\n\n\n\n\n\n\n\nRichard, F. D., Bond Jr, C. F., & Stokes-Zoota, J. J. (2003). One hundred years of social psychology quantitatively described. Review of general psychology, 7(4), 331-363.\n\n\n\n\nWhat a r = .3 looks like. [Source]\n\n\n\n\n\n\n\nA “correlation” / slope could look like any of the following graphs [Anscombe’s Quartet]\n\n\n\n\n\n\n\nThe Replication Crisis = Hard to Trust Any One Study.\n\n\n\n\n\n\n\nOriginal study effect size versus replication effect size (correlation coefficients).\n\n\n\n\n\n\n\n4. Statistical Conclusion Validity\nAre we adhering to “best practices” and doing the analyses correctly?\n\np-hackingbad methodsopen sciencepre-registration works“Many Labs”\n\n\n\np-hacking : making changes to your model or data in order to “get” your p-values.\n\nvisit : https://stats.andrewheiss.com/hack-your-way/\nmodel : economic performance ~ political power + error\n\ndecide how to operationalize political power\ndecide how to operationalize economic performance\ndecide how to adjust your model\n\n\n\n\n\n\n\n\n\nOpen-Science : be transparent. share code and data; science is a process.\n\nCenter for Open Science\nOpen Science Foundation (OSF). Hosting data.\n\nlink to pre-registration guides\n\n\n\n\n\n\nAllen C, Mehler DMA (2019) Correction: Open science challenges, benefits and tips in early career and beyond. PLOS Biology 17(12): e3000587. https://doi.org/10.1371/journal.pbio.3000587\n\n\n\n\nbe transparent & collaborative; science is a process.\n\n\n\n\n\n\n\n\n\n\nX. IS Validity Possible?\n\nis there a “truth” to people? maybe there is no truth? maybe the endeavor is impossible (post-positivism), defined entirely by our processes (social constructivism), or bad (anti-positivism).\nshould there be a truth to people? why does this matter? who will use this knowledge in practice (to help? to hurt?)\n\n“If you want knowledge, you must take part in the practice of changing reality. If you want to know the taste of a pear, you must change the pear by eating it yourself. If you want to know the structure and properties of the atom, you must make physical and chemical experiments to change the state of the atom. If you want to know the theory and methods of revolution, you must take part in revolution. All genuine knowledge originates in direct experience.” - Mao"
   },
   {
     "objectID": "calstats/slides/13_Conclusion2Intro.html#break-time-meet-back-at",
@@ -3658,21 +3658,21 @@
     "href": "calstats/slides/13_Conclusion2Intro.html#models-are-complicated",
     "title": "",
     "section": "Models Are Complicated",
-    "text": "Models Are Complicated"
+    "text": "Models Are Complicated\n\n1. Quadratic Effects : A Regression Line Can Bend\n\n\n\n2. Interaction Effects\nChapter on Interaction Effects The Regression Line Changes Depending on Some Other Variable\n\nThe Effect(s) Depend.Fanon\n\n\n\n\n\n\n\n\n\nBertrand, M., & Mullainathan, S. (2004). Are Emily and Greg more employable than Lakisha and Jamal? A field experiment on labor market discrimination. American economic review, 94(4), 991-1013\n\n\n\n\n\nFrantz Fanon, Black Skin White Masks (1967) : “To speak means to be in a position to use a certain syntax, to grasp the morphology of this or that language, but it means above all to assume a culture, to support the weight of civilization…Every colonized people–in other words, every people in whose soul an inferiority complex has been created by the death and burial of its local cultural originality–finds itself face to face with the language of the civilizing nation; that is, with the culture of the mother country. The colonized is elevated above his jungle status in proportion to his adoption of the mother country’s cultural standards.”\n\n\n\n\n\n\n3. Overfitting : When You Get Too Complicated\n\n\n\n4. Generalized Linear Models (e.g., “Logistic Regression”)\n\n\nwhat’s wrong?\n\nthe graphthe model\n\n\n\nh &lt;- read.csv(\"~/Dropbox/!GRADSTATS/Datasets/Hormone Data/hormone_dataset.csv\")\nh$sexF &lt;- as.factor(h$sex)\nlevels(h$sexF) &lt;- c(\"Male\", \"Female\")\nh$sexF &lt;- relevel(h$sexF, ref = \"Female\")\n\nplot(sex ~ test_mean, data = h, xlab = \"Testosterone\", ylab = \"Sex (1 = Male, 2 = Female)\")\nmod2 &lt;- lm(sex ~ test_mean, data = h)\nabline(mod2)\n\n\n\n\n\n\n\n\n\n\n\nsummary(mod2)\n\n\nCall:\nlm(formula = sex ~ test_mean, data = h)\n\nResiduals:\n    Min      1Q  Median      3Q     Max \n-0.6341 -0.2735 -0.1131  0.3306  0.9166 \n\nCoefficients:\n             Estimate Std. Error t value Pr(&gt;|t|)    \n(Intercept)  1.862302   0.087390  21.310  &lt; 2e-16 ***\ntest_mean   -0.007303   0.001017  -7.181 2.11e-10 ***\n---\nSignif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1\n\nResidual standard error: 0.368 on 88 degrees of freedom\n  (32 observations deleted due to missingness)\nMultiple R-squared:  0.3695,    Adjusted R-squared:  0.3623 \nF-statistic: 51.56 on 1 and 88 DF,  p-value: 2.111e-10\n\n\n\n\n\n\n\nwhat’s better?\n\nthe graphthe model\n\n\n\nh$sexR &lt;- h$sex - 1\nglmod &lt;- glm(sexR ~ test_mean, data = h, family = \"binomial\")\nplot(sexR ~ test_mean, data = h,\n     xlab = \"Testosterone\",\n     ylab = \"Probability of Being Female\")\ncurve(predict(glmod, data.frame(test_mean=x), type = \"resp\"), add = T, col = \"red\", lwd = 2)\n\n\n\n\n\n\n\n\n\n\n\nsummary(glmod)\n\n\nCall:\nglm(formula = sexR ~ test_mean, family = \"binomial\", data = h)\n\nCoefficients:\n            Estimate Std. Error z value Pr(&gt;|z|)    \n(Intercept)  4.81974    1.19821   4.022 5.76e-05 ***\ntest_mean   -0.09200    0.02081  -4.420 9.86e-06 ***\n---\nSignif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1\n\n(Dispersion parameter for binomial family taken to be 1)\n\n    Null deviance: 109.96  on 89  degrees of freedom\nResidual deviance:  56.09  on 88  degrees of freedom\n  (32 observations deleted due to missingness)\nAIC: 60.09\n\nNumber of Fisher Scoring iterations: 7"
   },
   {
     "objectID": "calstats/slides/13_Conclusion2Intro.html#multilevel-models-mlm.-conceptual-understanding",
     "href": "calstats/slides/13_Conclusion2Intro.html#multilevel-models-mlm.-conceptual-understanding",
     "title": "",
     "section": "5. Multilevel Models (MLM). Conceptual Understanding",
-    "text": "5. Multilevel Models (MLM). Conceptual Understanding"
+    "text": "5. Multilevel Models (MLM). Conceptual Understanding\n\nDefinition : Multilevel Models (MLM)\n\nHierarchical linear models, mixed effects models, random effects models, others?\n\nLevel 1 : the smallest unit of analysis (where the DV is measured)\nLevel 2 : organize non-independent responses at Level 1.\n\n\n\n\nExamples :\n\nStudents in SchoolRepeated Measure Studies\n\n\nnon-independence : students in a school are similar to each other\n\n\n\nnon-independence : person at time 1 is still the same person at time 2\n\n\n\n\n\n\n\n\n\n\nThe Formulas\nThe Linear Model\n\\[\\huge y = \\beta_0 + \\beta_1x_1 + ... + \\beta_kx_k + \\epsilon\\]\n\n\n\nWhy Are We Doing This?\n\nThe Assumption of Independence Has Been Violated! (MLM increases our power and reliability as scientists.)\n\nMultiple measures of an individual gives you a more reliable estimate of what and who they are.\nA person serves as their own control, so can more precisely examinine how a person changes over time.\n\nModel more complex phenomenon.\n\nHow people change over time (within-person variation).\nSimpson’s Paradox"
   },
   {
     "objectID": "calstats/slides/13_Conclusion2Intro.html#how-do-we-do-this-in-r",
     "href": "calstats/slides/13_Conclusion2Intro.html#how-do-we-do-this-in-r",
     "title": "",
     "section": "How Do We Do This in R?",
-    "text": "How Do We Do This in R?"
+    "text": "How Do We Do This in R?\n\nExample : The Sleep Dataset\n\nDetails“Between Person”“Within-Person”Random Effects\n\n\nFrom the ?sleep dataset: “Data which show the effect of two soporific drugs (increase in hours of sleep compared to control).”\n\nExtra : increase in hours of sleep\nGroup : drug given (1 = control; 2 = drug)\nID : patient ID\n\n\n\n\n\n\nlibrary(ggplot2)\nggplot(sleep, aes(y = extra, x = group)) + \n  geom_point(size=2) + \n  stat_summary(fun.data=mean_se, color = 'red', size = 1.25, linewidth = 2)\n\n\n\n\n\n\n\n\n\n\nlmod &lt;- lm(extra ~ as.factor(group), data = sleep)\nsummary(lmod)\n\n\nCall:\nlm(formula = extra ~ as.factor(group), data = sleep)\n\nResiduals:\n   Min     1Q Median     3Q    Max \n-2.430 -1.305 -0.580  1.455  3.170 \n\nCoefficients:\n                  Estimate Std. Error t value Pr(&gt;|t|)  \n(Intercept)         0.7500     0.6004   1.249   0.2276  \nas.factor(group)2   1.5800     0.8491   1.861   0.0792 .\n---\nSignif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1\n\nResidual standard error: 1.899 on 18 degrees of freedom\nMultiple R-squared:  0.1613,    Adjusted R-squared:  0.1147 \nF-statistic: 3.463 on 1 and 18 DF,  p-value: 0.07919\n\n\n\n\n\n\n\n\n\nggplot(sleep, aes(y = extra, x = group, color = ID)) + \n  geom_point(size=2) + \n  geom_line(aes(group = ID), linewidth = 0.75)\n\n\n\n\n\n\n\n\n\nFixed Effects : The “Average” across all the grouping variables.\n\n#install.packages(\"lme4\")\nlibrary(lme4)\n\nLoading required package: Matrix\n\nlibrary(lmerTest)\n\n\nAttaching package: 'lmerTest'\n\n\nThe following object is masked from 'package:lme4':\n\n    lmer\n\n\nThe following object is masked from 'package:stats':\n\n    step\n\nlibrary(Matrix)\nmlmod &lt;- lmer(extra ~ as.factor(group) + (1 | ID), data = sleep)\nsummary(mlmod)\n\nLinear mixed model fit by REML. t-tests use Satterthwaite's method [\nlmerModLmerTest]\nFormula: extra ~ as.factor(group) + (1 | ID)\n   Data: sleep\n\nREML criterion at convergence: 70\n\nScaled residuals: \n     Min       1Q   Median       3Q      Max \n-1.63372 -0.34157  0.03346  0.31511  1.83859 \n\nRandom effects:\n Groups   Name        Variance Std.Dev.\n ID       (Intercept) 2.8483   1.6877  \n Residual             0.7564   0.8697  \nNumber of obs: 20, groups:  ID, 10\n\nFixed effects:\n                  Estimate Std. Error      df t value Pr(&gt;|t|)   \n(Intercept)         0.7500     0.6004 11.0814   1.249  0.23735   \nas.factor(group)2   1.5800     0.3890  9.0000   4.062  0.00283 **\n---\nSignif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1\n\nCorrelation of Fixed Effects:\n            (Intr)\nas.fctr(g)2 -0.324\n\n\n\n\n\n\n\n\n\nggplot(sleep, aes(y = extra, x = group, color = ID)) + \n  geom_point(size=2) + \n  geom_line(aes(group = ID), linewidth = 0.75)\n\n\n\n\n\n\n\n\n\n\nICC = Intraclass Correlation Coefficient = how much the variation in our grouping variable (here : subject) explains total variation.\nTo calculate : take variance of intercept / total variance\n\n2.8483 / (2.8483 + 0.7564)\n\n[1] 0.7901628\n\n\nOR :\n\nlibrary(performance)\nicc(mlmod)\n\n# Intraclass Correlation Coefficient\n\n    Adjusted ICC: 0.790\n  Unadjusted ICC: 0.668\n\n\n\n\n\n\n\n\n\n\nStatistics Exists Outside of Psych 101\n\nBooks and Blogs and YouTube!\n\nBooks :\n\nR for Data Science (Hadley Wickham) : http://r4ds.had.co.nz/\nModels Demystified : https://m-clark.github.io/book.html\n\nBlogs :\n\nAndrew Gelman blog : http://andrewgelman.com/ \nNelson, Simons, Simonsohn : datacolada.org/\n\nTwitter / BlueSky Follows :\n\n@siminevazire (personality & open science)\n@djnavarro (cognitive sci and r art)\n@NeilLewisJr (psych and education)\n\n\n\n\n\nPractice The Thing You Want to Do!\n\nRA —&gt; Honors Thesis Pipeline. Psych 199 positions are posted on the psych website, but also do direct reach out to grad students who are involved in research that interests you.\nOther Supported Research Opportunities at Cal. Go bears.\nBerkeley Undergraduate Research Journal.Maybe your final project goes here?\n\n\n\nFAREWELL!!\n{fig-align=“center” fig-width = 60%}"
   },
   {
     "objectID": "calstats/notes/Week1.html",
@@ -9154,5 +9154,82 @@
     "title": "RECAP : Four Validities This Semester",
     "section": "TLDR : good to find ways to test to make sure your results will repeat that are not entirely dependent on the data that you collected.",
     "text": "TLDR : good to find ways to test to make sure your results will repeat that are not entirely dependent on the data that you collected."
+  },
+  {
+    "objectID": "calstats/notes/Week13.html",
+    "href": "calstats/notes/Week13.html",
+    "title": "Week 13 - Monday, November 30th",
+    "section": "",
+    "text": "Week 13 - Monday, November 30th\n\n\n\n\n\n\nNoteAnnouncements and Agenda and Advertisement(s)\n\n\n\n\n\n\n\n\nTHE END IS NEAR! Last class (and a final project). Whew!\nRRR Week : No class Monday. GSIs holding extra office hours I think?\nFINAL PROJECT DUE Sunday, December 13th AT 11:59 PM. Use the rubric as a guide! Late submissions risk an incomplete in the class. Incomplete grades are only given for students missing the final project, but otherwise passing the class. I am sorry that it is so hard to be a Berkeley student sometimes &lt;3\n\n\nToday, on Psych 101…\n\n3:10 - 3:35. Check-In and Announcements\n3:35 - 4:40. Final Final Project Stuff\n4:40 - 4:50. Break Time\n4:50 - ????. The Learning is Over; Would You Like to Learn More???\n\n\n\n\n\n\n\nClass Slides and Materials\n\n\nCheck-In. Wrapping Up. So long. Farewell.\nProfessor Notes. My R scripts and other notes, saved in real-time.\nFinal Project Description & Rubric.\n\n\n\n\nBye!"
+  },
+  {
+    "objectID": "calstats/slides/13_the_end_slide.html#check-in-the-end-is-near",
+    "href": "calstats/slides/13_the_end_slide.html#check-in-the-end-is-near",
+    "title": "",
+    "section": "Check-In : The End is Near!",
+    "text": "Check-In : The End is Near!"
+  },
+  {
+    "objectID": "calstats/slides/13_the_end_slide.html#the-rich-lyons-is-our-chancellor-and-the-professor-of-this-class-has-invited-me-to-give-a-distinguished-gobears-guest-lecture",
+    "href": "calstats/slides/13_the_end_slide.html#the-rich-lyons-is-our-chancellor-and-the-professor-of-this-class-has-invited-me-to-give-a-distinguished-gobears-guest-lecture",
+    "title": "",
+    "section": "The Rich Lyons is our chancellor and the professor of this class has Invited me to give a Distinguished GoBears Guest Lecture",
+    "text": "The Rich Lyons is our chancellor and the professor of this class has Invited me to give a Distinguished GoBears Guest Lecture\n\nStudent Example Goes Here"
+  },
+  {
+    "objectID": "calstats/slides/13_the_end_slide.html#final-final-project-stuff",
+    "href": "calstats/slides/13_the_end_slide.html#final-final-project-stuff",
+    "title": "",
+    "section": "Final Final Project Stuff",
+    "text": "Final Final Project Stuff"
+  },
+  {
+    "objectID": "calstats/slides/13_the_end_slide.html#four-validities-this-semester",
+    "href": "calstats/slides/13_the_end_slide.html#four-validities-this-semester",
+    "title": "",
+    "section": "Four Validities This Semester",
+    "text": "Four Validities This Semester\n\nConstruct Validity\nExternal Validity\nInternal Validity\nStatistical Conclusion Validity"
+  },
+  {
+    "objectID": "calstats/slides/13_the_end_slide.html#statistical-conclusion-validity",
+    "href": "calstats/slides/13_the_end_slide.html#statistical-conclusion-validity",
+    "title": "",
+    "section": "4. Statistical Conclusion Validity",
+    "text": "4. Statistical Conclusion Validity\n\nWas your hypothesis supported by the data?\nWas the relationship between two variables strong?\nWas the relationship between two variables strong?"
+  },
+  {
+    "objectID": "calstats/slides/13_the_end_slide.html#break-time-meet-back-at",
+    "href": "calstats/slides/13_the_end_slide.html#break-time-meet-back-at",
+    "title": "",
+    "section": "BREAK TIME : MEET BACK AT",
+    "text": "BREAK TIME : MEET BACK AT"
+  },
+  {
+    "objectID": "calstats/slides/13_the_end_slide.html#the-learning-is-over-would-you-like-to-learn-more",
+    "href": "calstats/slides/13_the_end_slide.html#the-learning-is-over-would-you-like-to-learn-more",
+    "title": "",
+    "section": "The Learning is Over; Would You Like to Learn More?",
+    "text": "The Learning is Over; Would You Like to Learn More?"
+  },
+  {
+    "objectID": "calstats/slides/13_the_end_slide.html#models-are-complicated",
+    "href": "calstats/slides/13_the_end_slide.html#models-are-complicated",
+    "title": "",
+    "section": "Models Are Complicated",
+    "text": "Models Are Complicated"
+  },
+  {
+    "objectID": "calstats/slides/13_the_end_slide.html#multilevel-models-mlm.-conceptual-understanding",
+    "href": "calstats/slides/13_the_end_slide.html#multilevel-models-mlm.-conceptual-understanding",
+    "title": "",
+    "section": "5. Multilevel Models (MLM). Conceptual Understanding",
+    "text": "5. Multilevel Models (MLM). Conceptual Understanding"
+  },
+  {
+    "objectID": "calstats/slides/13_the_end_slide.html#how-do-we-do-this-in-r",
+    "href": "calstats/slides/13_the_end_slide.html#how-do-we-do-this-in-r",
+    "title": "",
+    "section": "How Do We Do This in R?",
+    "text": "How Do We Do This in R?"
   }
 ]
