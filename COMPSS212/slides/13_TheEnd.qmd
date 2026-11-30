@@ -1,0 +1,441 @@
+---
+title: ""
+format: 
+  html: default
+  revealjs: 
+    output-file: "the_end_slides.html"
+    slide-level: 3
+    smaller: true
+    code-overflow: wrap
+    controls: true
+---
+
+## [**Check-In : More Sleep (and Models)**](https://forms.gle/voQjrsf1jas3XqrYA)
+
+**Question:** Is there a relationship between number of days of sleep deprivation and reaction time?
+
+::: panel-tabset
+#### KEY TERMS
+
+- **Multilevel Models :** when we define linear models for different levels of analysis in one big organized model.
+  - **Level 1 :** the smallest unit of analysis (where the DV is measured)
+  - **Level 2 :** organize non-independent responses at Level 1.
+- **Random Effects :** the linear models for level 1
+  - **Random Intercept :** the variation in where the level 1 lines START at X = 0
+  - **Random Slope :** the variation in how the level 1 lines CHANGE (as X increases by 1)
+- **Fixed Effects :** the "average" pattern seen across level 1
+  - **Intercept :** the average starting place when the average of X is zero.
+  - **Slope :** the average relationship as the average of X increases by 1
+
+#### The Graph
+
+```{r}
+#| echo: false
+#| message: false
+#| warning: false
+library(lme4)
+library(ggplot2)
+library(ggthemes)
+s <- sleepstudy
+
+mod <- lmer(Reaction ~ Days + (Days | Subject), data = s)
+
+s$pred_subject <- predict(mod)                # Includes random effects
+s$pred_pop     <- predict(mod, re.form = NA)  # Fixed effects only
+
+ggplot(s, aes(x = Days, y = Reaction, shape = Subject)) +
+  geom_point(alpha = 0.4, color = "gray40") +
+  scale_shape_manual(values = c(1:18)) + 
+  geom_line(aes(y = pred_subject, group = Subject), color = "gray40", alpha = 0.6) +
+  geom_line(aes(y = pred_pop), color = "black", linewidth = 2) +
+  labs(
+    title = "Reaction Time by Days of Sleep Deprivation",
+    subtitle = "Gray: Random Effects (subject-specific) | Black: Fixed Effect (average pattern)",
+    x = "Days of Sleep Deprivation",
+    y = "Reaction Time (ms)"
+  ) +
+  theme_bw()
+
+summary(mod)
+
+```
+
+#### The Model
+
+```{r}
+summary(mod)
+```
+
+#### The Code I Used.
+
+```         
+## The Dataset and Packages
+library(lme4)
+library(ggplot2)
+library(ggthemes)
+?sleepstudy # A classic teaching dataset from lmer.
+s <- sleepstudy
+
+mod <- lmer(Reaction ~ Days + (Days | Subject), data = s)
+
+s$pred_subject <- predict(mod)                # I used google gemini for this
+s$pred_pop     <- predict(mod, re.form = NA)  # and adding these values to the graph
+
+ggplot(s, aes(x = Days, y = Reaction, shape = Subject)) +
+  geom_point(alpha = 0.4, color = "gray40") +
+  scale_shape_manual(values = c(1:18)) + 
+  geom_line(aes(y = pred_subject, group = Subject), color = "gray40", alpha = 0.6) +
+  geom_line(aes(y = pred_pop), color = "black", linewidth = 2) +
+  labs(
+    title = "Reaction Time by Days of Sleep Deprivation",
+    subtitle = "Gray: Random Effects (subject-specific) | Black: Fixed Effect (average pattern)",
+    x = "Days of Sleep Deprivation",
+    y = "Reaction Time (ms)"
+  ) +
+  theme_bw()
+
+summary(mod)
+```
+:::
+
+### Example 2 : Nature and Pain
+
+::: panel-tabset
+#### Questions.
+
+- **ICE BREAKER :** what’s your favorite place in the bay area to see nature?
+
+- **THE STUDY :** participants were shocked while looking at images (virtual nature, urban, or indoor) while getting their brains scanned. participants rated the subjective unpleasantness of each trial.
+
+- **THE TABLE :**
+
+  - What is going on with this models?
+
+  - What seems important?
+
+  - What seems irrelevant?
+
+  - What questions do you have?
+
+#### Abstract
+
+[full article](https://www.nature.com/articles/s41467-025-56870-2#Abs1)
+
+![](images/clipboard-4104670342.png){width="417"}
+
+#### Linear Model Table
+
+[link to SI materials](https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-025-56870-2/MediaObjects/41467_2025_56870_MOESM1_ESM.pdf)
+
+![](images/clipboard-1296174099.png){width="458"}
+:::
+
+# RECAP : [Four Validities This Semester](https://journals.sagepub.com/doi/pdf/10.1177/09637214211067779?casa_token=J2fnwbroJB0AAAAA:rTHf9SZpJvyTDvvajR8Fb9PmHCDqZicCgxrAfhLI7Nl-OnGfLZjrbe_oNobr-KZKSFMCQE--2e-A)
+
+1.  Construct Validity
+2.  External Validity
+3.  Internal Validity
+4.  Statistical Conclusion Validity
+
+## 1. Construct Validity {.smaller}
+
+- Are we measuring what we want to measure? (If not, how might this influence the results?)
+- [Psychomotor Vigilance Task Interactive Example](http://try.cognitionlab.com/demo/demo_types/srt/shell.html?exp=counter)
+
+![](images/clipboard-3897998961.png){width="494"}
+
+## 2. External Validity {.smaller}
+
+::::: columns
+::: {.column width="50%"}
+Do our results generalize to other samples?
+
+- **sampling error :** do we trust the statistical testing \[& power?\]
+- **sampling bias :** who are these volunteers? what cultural/personality/biological differences might influence the results (and how)?
+:::
+
+::: {.column width="50%"}
+![](images/clipboard-3370298171.png){width="728"}
+:::
+:::::
+
+## 3. Internal Validity. {.smaller}
+
+::::: columns
+::: {.column width="50%"}
+- Is the relationship between the variables causal?
+- (If not, what other variables might explain the relationship?)
+:::
+
+::: {.column width="50%"}
+![](images/clipboard-3626608763.png){width="1008"}
+:::
+:::::
+
+## PRACTICE : 3/4 Validities on the Vision Board {.smaller}
+
+**for your final project question.**
+
+- **construct validity :** how would you measure these variables?
+- **external validity :** how much data would you need (power planning)? biases in your sample?
+- **internal validity :** possible to do an experiment (manipulation / random assignment)?
+
+## BREAK TIME.
+
+![](images/clipboard-3872254257.png)
+
+## 4. Statistical Conclusion Validity. Are we adhering to “best practices” and doing the analyses correctly? {.smaller}
+
+### 4. Statistical Conclusion Validity.
+
+1.  Issues of **construct validity** and **external validity.**
+2.  But also **conclusion validity**.
+    1.  [We could not exactly replicate these results](https://www.dropbox.com/scl/fi/5p8ydrz60y0uo54nh36u6/Lab-5-Professor-Key.pdf?rlkey=3e8qfd56266c4wqcygy1lt77d&dl=0).
+    2.  "Unclear" why the researcher defined these specific models...
+
+![](images/clipboard-214427032.png){width="1151"}
+
+### 4. Statistical Conclusion Validity. {.smaller}
+
+1.  [pre-register analyses.](https://www.cos.io/initiatives/prereg) (and don't cheat or "p-hack".)
+
+![](images/clipboard-1668702103.png){width="611"}
+
+Allen C, Mehler DMA (2019) Correction: Open science challenges, benefits and tips in early career and beyond. PLOS Biology 17(12): e3000587. https://doi.org/10.1371/journal.pbio.3000587
+
+### 4. Statistical Conclusion Validity. {.smaller}
+
+1.  [pre-register analyses.](https://www.cos.io/initiatives/prereg) (and don't cheat or "p-hack".)
+
+2.  **use the "right" methods.** science is hard. lots of tools to try and do the right thing.
+
+```         
+Common Statistical Mistakes. Any you are doing? Questions?? Feeling the pressure???
+
+Absence of an adequate control condition/group
+
+Interpreting comparisons between two effects without directly comparing them
+
+Spurious correlations
+
+Inflating the units of analysis
+
+Correlation and causation
+
+Use of small samples
+
+Circular analysis
+
+Flexibility of analysis
+
+Failing to correct for multiple comparisons
+
+Over-interpreting non-significant results
+```
+
+### 4. Statistical Conclusion Validity. {.smaller}
+
+1.  [pre-register analyses.](https://www.cos.io/initiatives/prereg) (and don't cheat or "p-hack".)
+
+2.  **use the "right" methods.** science is hard. lots of tools to try and do the right thing.
+
+3.  [be transparent.](https://journals.sagepub.com/doi/10.1177/2515245917747646) share code and data; science is a process.
+
+![](images/clipboard-3774762721.png){width="603"}
+
+## X. Direct Experience Validity {.smaller}
+
+```         
+“If you want knowledge, you must take part in the practice of changing reality. If you want to know the taste of a pear, you must change the pear by eating it yourself. If you want to know the structure and properties of the atom, you must make physical and chemical experiments to change the state of the atom. If you want to know the theory and methods of revolution, you must take part in revolution. All genuine knowledge originates in direct experience.” - Mao
+```
+
+1.  how do your direct experiences influence your work?
+
+2.  how might your work influence people's direct experiences?
+
+# BYE!! THANKS!!!
+
+![](images/clipboard-1038042391.png)
+
+# Would You Like to Learn More?
+
+### Statistical Conclusion Validity : Overfitting
+
+When your model is too complex, each variable in the model (parameter) increases the model complexity.
+
+- **ACTIVITY** : Where could you draw the line of best fit here?
+
+```{r}
+#| echo: false
+library(ggplot2)
+# Fakin' some data.
+set.seed(42)
+n <- 100
+x <- seq(-5, 5, length.out = n)
+y <- sin(x) + rnorm(n, sd = 2)
+d <- data.frame(x, y)
+
+# Graphin the fake data.
+ggplot(d, aes(x, y)) +
+  geom_point(size = 2) +
+  # stat_smooth(method = "lm", formula = y ~ poly(x, 25), se = FALSE, color = "red", size = 2) +
+  # labs(title = "Overfit Model (25-Degree Polynomial IV") +
+  theme_minimal()
+```
+
+### Overfitting
+
+- **KEY IDEA : complex models that perfectly fit the data are problematic**
+
+  - You essentially describing your sample, and not the underlying population (which is usually the goal of multiple regression.)
+
+- We don’t expect over-fit models to generalize to other samples. \[[Image source](https://m-clark.github.io/book-of-models/machine_learning.html#fig-over-under)\]
+
+  ![](images/clipboard-1671821619.png){width="700"}
+
+### Cross Validation : Conceptual Understanding
+
+**Cross Validation.** To ensure your model generalizes to other samples, you can a) replicate, or b) cross-validate your data. Cross validation involves dividing your sample into sub-samples; define a model on one sample, then test the model in the other(s).
+
+![](images/clipboard-1149542436.png){width="699"}
+
+### Example : An Interaction Effect
+
+The Relationship Between Social Support and Happiness Depends on GDP 
+
+::: {.panel-tabset}
+
+#### The Graph
+
+```{r}
+#| echo: false
+#| message: false
+#| warning: false
+h <- read.csv("~/Dropbox/!GRADSTATS/Datasets/World Happiness Report - 2024/World-happiness-report-2024.csv", stringsAsFactors = T)
+library(ggplot2)
+library(jtools)
+
+## Some data cleaning.
+h$GDPcat <- ifelse(scale(h$Log.GDP.per.capita) > sd(h$Log.GDP.per.capita, na.rm = T), "High GDP", "Low GDP")
+h$GDPcat <- as.factor(h$GDPcat)
+# plot(h$GDPcat) # making sure this re-leveling worked.
+ggplot(data = subset(h, !is.na(h$GDPcat)), aes(y = scale(Ladder.score), x = scale(Social.support), color = GDPcat)) + 
+  geom_point(alpha = .5, position = "jitter") +
+  geom_smooth(method = "lm") + labs(title = "Graph of an Interaction Effect from Lecture 10") + xlab("Social Support") + ylab("Happiness (Ladder Score)") +
+  theme_apa()
+```
+
+#### Table.
+
+```{r}
+#| echo: false
+mod1 <- lm(scale(Ladder.score) ~ scale(Log.GDP.per.capita), data = h)
+mod2 <- lm(scale(Ladder.score) ~ scale(Social.support), data = h)
+mod3 <- lm(scale(Ladder.score) ~ scale(Log.GDP.per.capita) + scale(Social.support), data = h)
+mod4 <- lm(scale(Ladder.score) ~ scale(Social.support) * scale(Log.GDP.per.capita), data = h)
+export_summs(mod1, mod2, mod3, mod4)
+```
+
+:::
+
+### Example : Cross Validating An Interaction Effect
+
+::: {.panel-tabset}
+
+#### LOOCV : Theory
+
+["Leave one out cross validation - LOOCV"](https://www.sthda.com/english/articles/38-regression-model-validation/157-cross-validation-essentials-in-r/); gif below via Wikipedia.
+
+![](images/clipboard-2666019779.png)
+
+#### Practice
+
+```{r}
+#| message: false
+#| warning: false
+# install.packages("caret")
+
+library(caret)
+train.control <- trainControl(method = "LOOCV")
+loocvmod <- train(Ladder.score ~ Social.support * Log.GDP.per.capita, data = h, method = "lm",
+                  trControl = train.control, na.action = "na.omit")
+print(loocvmod)
+```
+
+#### Interpretation
+
+**You'll often see a few different methods of evaluating model fit.**
+
+- $R^2$. Our good friend. The proportion of variance explained by the model (vs. the mean)
+- **Rooted Mean Squared Error (RMSE)**. The average amount of residual error (actual - predicted values).
+- **Mean Absolute Error.** The average of the absolute value of the residuals; less sensitive to outliers than RMSE or $R^2$. 
+
+
+#### "Holdout Cross Validtation"
+
+```{r}
+sample(0:1, nrow(h), replace = T, prob = c(.7, .3)) # using the sample function
+
+set.seed(424242)
+random.selection <- sample(0:1, nrow(h), replace = T, prob = c(.7, .3))
+htrain <- h[random.selection == 0,]
+htest <- h[random.selection == 1,]
+
+## Model in training Data
+train.mod <- lm(Ladder.score ~ Social.support * Log.GDP.per.capita, data = htrain)
+summary(train.mod)
+predict(train.mod) # the predicted values of the DV, based on our model.
+
+## Applying the model to our testing dataset.
+predict(train.mod, newdata = htest) # produces predicted values from our training model, using the testing data.
+predval.test <- predict(train.mod, newdata = htest)  # saves these predicted values from the testing dataset.
+
+## Calculating R^2
+test.mod.resid <- htest$Ladder.score - predval.test
+SSE <- sum(test.mod.resid^2, na.rm = T)
+SSE
+
+test.resid <- htest$Ladder.score - mean(htest$Ladder.score, na.rm = T)
+SST <- sum(test.resid^2, na.rm = T)
+(SST - SSE)/SST
+```
+
+:::
+
+### Watch Out for Multicollinearity.
+
+If your independent variables are highly related, then your multivariate regression slope estimates are not uniquely determined. weird things happen to your coefficients, and this makes it hard to interpret your effects.
+
+- **IN R :** check the "variance inflation factor" (VIF); a measure of how much one IV is related to all the other IVs in the model. "Tradition" is that if VIF is \> 5 (or I've also seen VIF \> 10) there's a problem in the regression.
+
+- $\large VIF_j=\frac{1}{1-R_{j}^{2}}$
+
+:::{.panel-tabset}
+
+#### Interaction Example
+```{r}
+#| echo: true
+#| message: false
+#| warning: false
+library(car)
+vif(mod4) # doesn't seem like multicollinearity is a problem.
+
+```
+
+#### Fake Example
+
+I created a highly correlated second IV for the sake of this example.
+
+```{r}
+h$health2 <- jitter(h$Healthy.life.expectancy, 300)
+
+plot(h$health2, h$Healthy.life.expectancy) # yup.
+
+multimod <- lm(Ladder.score ~ Healthy.life.expectancy + health2, data = h) # both in the model.
+summary(multimod) # results! Things look good....
+vif(multimod) # ...but wait!
+```
+
+:::
+
+## TLDR : good to find ways to test to make sure your results will repeat that are not entirely dependent on the data that you collected.
