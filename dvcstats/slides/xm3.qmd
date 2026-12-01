@@ -20,7 +20,7 @@ tbl-colwidths: [70,25]
 ```{r}
 d <- read.csv("~/Dropbox/!WHY STATS/Professor Datasets/Culture and Awe (2024)/culture_awe_fear.csv", stringsAsFactors = T)
 mod <- lm(Fear ~ Anger, data = d)
-summary(mod)
+summary(mod) 
 ```
 :::
 
