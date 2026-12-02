@@ -13,43 +13,29 @@ format:
 tbl-colwidths: [50,50]
 ---
 
-### [Check-In : Interpreting A Regression Table](https://docs.google.com/forms/d/e/1FAIpQLSdosJZ27aIXCg6EiC_q_dd2hCGzR4j_auFi4ajlEGhZ-wIlig/viewform?usp=header)
-
-*Note : number of friends = facebook friends; numbers in parentheses are standard [errors]{.underline}.*
-
-![](images/clipboard-867791882.png){width="685"}
-
-### Interpreting the Regression Table
+### [Check-In : Final Project Check-In](https://docs.google.com/forms/d/e/1FAIpQLSdosJZ27aIXCg6EiC_q_dd2hCGzR4j_auFi4ajlEGhZ-wIlig/viewform?usp=header)
 
 ::::: columns
-::: {.column width="60%"}
-![](images/clipboard-867791882.png){width="685"}
+::: {.column width="50%"}
+![](images/clipboard-752157706.png){width="535"}
 :::
 
-::: {.column width="40%"}
-- Model 1 :
+::: {.column width="50%"}
+ICE-BREAKER : if you HAD to get a tattoo, what would you get? where would you get it? would it face toward you or other people?
 
-- Model 2 :
+FINAL PROEJCT :
 
-- Model 3 :
+- what is your project model?
 
-- Model 4 :
+- what PATTERN do you expect to see between each IV and the DV?
+
+- any questions / concerns?
 :::
 :::::
 
-### From Regression Table to Results Section
+## Multiple Regression
 
-::::: columns
-::: {.column width="40%"}
-![](images/clipboard-867791882.png){width="685"}
-:::
-
-::: {.column width="60%"}
-![](images/clipboard-2212237259.png){width="861"}
-:::
-:::::
-
-### Multiple Regression : what's going on? {.smaller}
+### Example : Predicting Height {.smaller}
 
 ::::::::: panel-tabset
 #### Data Cleaning
@@ -238,6 +224,40 @@ export_summs(moda, modb, modc,
 ```
 :::
 
+### Example : Predicting Life Satisfaction
+
+*Note : number of friends = facebook friends; numbers in parentheses are standard [errors]{.underline}.*
+
+::::: columns
+::: {.column width="60%"}
+![](images/clipboard-867791882.png){width="685"}
+:::
+
+::: {.column width="40%"}
+**ON THE VISION BOARD :**
+
+- ICE-BREAKER : what is an important part of your satisfied life?
+
+- INTERPRET ONE RESULT : choose one variable from a model; what is the relationship between the variable and life satisfaction?
+
+- INTERPRET A CHANGE IN SLOPE : how does one relationship change between two models? note that the same variable must be included in different models for you to see the change (e.g., you can see age change across Models 1 - 4, but can only see Extraversion change between Models 3 and 4).
+:::
+:::::
+
+### From Regression Table to Results Section
+
+::::: columns
+::: {.column width="40%"}
+![](images/clipboard-867791882.png){width="685"}
+:::
+
+::: {.column width="60%"}
+![](images/clipboard-2212237259.png){width="861"}
+:::
+:::::
+
+## [Working on Milestone 3](https://docs.google.com/document/d/1ScvG86PiyyqHO7Ob5bki04XGzCwLodQ4h57n9Jq5DYI/edit?tab=t.0#bookmark=kix.tscgdcazxbbz)
+
 ### Optional : Chapter 11 (on Interaction Effects)
 
 - **Key Idea :** the effect of the IV on the DV *depends on* another IV.
@@ -299,27 +319,3 @@ jtools::export_summs(moda, modb, modc, modd,
                        "Long Hair * Is Female"= "long.hairYes:is.femaleYes"))
 ```
 :::
-
-### Final Project Workshop : [Milestone 3](https://docs.google.com/document/d/1ScvG86PiyyqHO7Ob5bki04XGzCwLodQ4h57n9Jq5DYI/edit?tab=t.0#bookmark=kix.tscgdcazxbbz)
-
-::::: columns
-::: {.column width="50%"}
-![](images/clipboard-752157706.png)
-:::
-
-::: {.column width="50%"}
-ICE-BREAKER :
-
-- light mode : if you HAD to get a tattoo, what would you get? where would you get it? would it face toward you or other people?
-
-- heavy mode : if you could change one thing about your childhood, what would you change?
-
-FINAL PROEJCT :
-
-- what is your project model?
-
-- what multiple regression might make sense?
-
-- where are you feeling STRESSED?
-:::
-:::::
