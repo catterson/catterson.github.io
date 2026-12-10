@@ -1,33 +1,26 @@
 ---
 title: ""
 format: 
+  html: default
   revealjs: 
     slide-level: 3
+    output-file: "15_TheEnd_Slides.html"
     link-external-newwindow: true
-    chalkboard: true
     controls: true
+    smaller: true
+navbar: false
 ---
 
-### Check-In : Survey –\> Poster Template {.smaller}
+### [Check-In : Anonymous Exit Survey](https://docs.google.com/forms/d/e/1FAIpQLSfKQ3ZKHjlkjnyKtOcoTRUP_H1prXmRTfyGkwlSB_z_lsKwhg/viewform?usp=sf_link)
 
-::::: columns
-::: {.column width="70%"}
--   **Do the check-in.** Thanks for a great semester!
-
-:::
-
-::: {.column width="30%"}
 ![](images/clipboard-1038042391.png){width="80%"}
-:::
-:::::
 
-### The Scientific Poster {.smaller}
+### The Scientific Poster (and [Final Project Rubric](https://docs.google.com/document/d/1QJKm9s8WUXAoYACf_pC9QIWdYyfEOHQNMnP4unkXGYI/edit?usp=sharing)) {.smaller}
 
 ::::: columns
 ::: {.column width="50%"}
--   how does the poster compare to the template?
--   what characteristics of the poster seem more or less effective?
--   other questions you have about this *genre* of scientific research?
+- evaluating student drafts with the rubric!
+- other questions you have about this *genre* of scientific research?
 :::
 
 ::: {.column width="50%"}
@@ -35,27 +28,7 @@ format:
 :::
 :::::
 
-## PART 1 : Summarizing Your Project in Poster Form {.smaller}
-
-::::: columns
-::: {.column width="70%"}
--   [**Final Project Description and Rubric**](https://docs.google.com/document/d/1QJKm9s8WUXAoYACf_pC9QIWdYyfEOHQNMnP4unkXGYI/edit?usp=sharing)
-
--   [**Poster Template**](https://docs.google.com/presentation/d/12vZTjpoXdL0tRVkxrvv1aVmKC657HUuzKng0mg9COPI/edit?usp=sharing)
-
-    -   create a copy to your Google Drive.
-
-    -   share the copy and add this to the Vision Board.
-
-    -   start editing
-:::
-
-::: {.column width="30%"}
-![](images/clipboard-752157706.png)
-:::
-:::::
-
-## [Four Validities This Semester](https://journals.sagepub.com/doi/pdf/10.1177/09637214211067779?casa_token=J2fnwbroJB0AAAAA:rTHf9SZpJvyTDvvajR8Fb9PmHCDqZicCgxrAfhLI7Nl-OnGfLZjrbe_oNobr-KZKSFMCQE--2e-A)
+## Part 2 : [Four Validities This Semester](https://journals.sagepub.com/doi/pdf/10.1177/09637214211067779?casa_token=J2fnwbroJB0AAAAA:rTHf9SZpJvyTDvvajR8Fb9PmHCDqZicCgxrAfhLI7Nl-OnGfLZjrbe_oNobr-KZKSFMCQE--2e-A)
 
 1.  Construct Validity
 2.  External Validity
@@ -64,7 +37,7 @@ format:
 
 ## RESEARCH SAYS...
 
--   "These findings suggest there are contexts in which suppression use may not be maladaptive, and demonstrate the benefits of studying emotion processes in real-life." - [Catterson, Eldesouky, & John (2018)](https://www.dropbox.com/scl/fi/4emfhfjarbxb066t2jqjk/Catterson_Eldesouky_2017.pdf?rlkey=ilnbia0ii1d2tu5rypl0jg7pv&dl=0)
+- "These findings suggest there are contexts in which suppression use may not be maladaptive, and demonstrate the benefits of studying emotion processes in real-life." - [Catterson, Eldesouky, & John (2018)](https://www.dropbox.com/scl/fi/4emfhfjarbxb066t2jqjk/Catterson_Eldesouky_2017.pdf?rlkey=ilnbia0ii1d2tu5rypl0jg7pv&dl=0)
 
 ![](images/clipboard-89188489.png)
 
@@ -72,9 +45,9 @@ format:
 
 ::::: columns
 ::: {.column width="50%"}
--   Did you measure what you want to measure?
--   (If not, how might this influence the results?)
--   Discuss : how did your measures get at "the truth"? have "error"?
+- Did you measure what you want to measure?
+- (If not, how might this influence the results?)
+- Discuss : how did your measures get at "the truth"? have "error"?
 :::
 
 ::: {.column width="50%"}
@@ -88,8 +61,8 @@ format:
 ::: {.column width="30%"}
 Do our results generalize to other samples?
 
--   sampling error : do we trust the statistical testing?
--   sampling bias : who are the people who we studied? what differences might influence the results (and how)?
+- **sampling error :** do we trust the statistical testing? (PATTERNS IN RANDOMNESS)
+- **sampling bias :** who are the people who we studied? what differences might influence the results (and how)?
 :::
 
 ::: {.column width="70%"}
@@ -103,8 +76,8 @@ Do our results generalize to other samples?
 
 ::::: columns
 ::: {.column width="30%"}
--   Is the relationship between the variables causal? reverse causal? 3rd variable?
--   (Is an experiment possible? What confounds would be most important to control??)
+- Is the relationship between the variables causal? reverse causal? 3rd variable?
+- (Is an experiment possible? What confounds would be most important to control??)
 :::
 
 ::: {.column width="70%"}
@@ -114,13 +87,13 @@ Do our results generalize to other samples?
 :::
 :::::
 
-## 4. Statistical Conclusion Validity {.smaller}
+### 4. Statistical Conclusion Validity {.smaller}
 
 ::::: columns
 ::: {.column width="50%"}
--   Was your hypothesis supported by the data?
--   Was the relationship between two variables strong?
--   Was the relationship between two variables strong?
+- Was your hypothesis supported by the data? (PATTERNS IN RANDOMNESS)
+- Was the relationship between two variables strong? (AVAILABILITY)
+- Do we trust this relationship? Is it real?? (INTUITION; PREVIOUS BELIEFS BIAS)
 :::
 
 ::: {.column width="50%"}
@@ -163,17 +136,17 @@ Are we adhering to “best practices” and doing the analyses correctly?
 ::: panel-tabset
 #### p-hacking
 
--   **p-hacking :** making changes to your model or data in order to "get" your p-values.
+- **p-hacking :** making changes to your model or data in order to "get" your p-values.
 
-    -   **visit :** <https://stats.andrewheiss.com/hack-your-way/>
+  - **visit :** <https://stats.andrewheiss.com/hack-your-way/>
 
-    -   **model : economic performance \~ political power + error**
+  - **model : economic performance \~ political power + error**
 
-        -   decide how to operationalize political power
+    - decide how to operationalize political power
 
-        -   decide how to operationalize economic performance
+    - decide how to operationalize economic performance
 
-        -   decide how to adjust your model
+    - decide how to adjust your model
 
 #### bad methods
 
@@ -181,13 +154,13 @@ Are we adhering to “best practices” and doing the analyses correctly?
 
 #### open science
 
--   **Open-Science :** be transparent. share code and data; science is a process.
+- **Open-Science :** be transparent. share code and data; science is a process.
 
-    -   [Center for Open Science](https://www.cos.io/open-science)
+  - [Center for Open Science](https://www.cos.io/open-science)
 
-    -   [Open Science Foundation (OSF)](https://osf.io). Hosting data.
+  - [Open Science Foundation (OSF)](https://osf.io). Hosting data.
 
--   [link to pre-registration guides](https://www.cos.io/initiatives/prereg)
+- [link to pre-registration guides](https://www.cos.io/initiatives/prereg)
 
 #### pre-registration works
 
@@ -212,4 +185,4 @@ Are we adhering to “best practices” and doing the analyses correctly?
 
 ## THE END : Farewell! {.smaller}
 
-![](https://www.gif-vif.com/trending/frog-dance-frog.gif.pagespeed.ce.P7TEOgyG1P.gif){fig-align="center" width="60%"}
+![](){fig-align="center" width="60%"}
